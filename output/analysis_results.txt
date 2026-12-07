@@ -1,0 +1,14 @@
+STATISTICAL ANALYSIS AND GAME PERFORMANCE ESTIMATION
+Dataset: simulated educational sample (20 observations)
+
+Pearson correlation: 0.9953
+
+Linear regression equation: Player_Score = 36.5804 + 2.0345 * Play_Hours
+
+Predicted scores:
+ Play_Hours  Estimated_Player_Score
+          5                   46.75
+         10                   56.93
+         15                   67.10
+         20                   77.27
+         25                   87.44
